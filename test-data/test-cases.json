@@ -1,0 +1,413 @@
+{
+  "positiveTests": [
+    {
+      "id": "Pos_Fun_0001",
+      "name": "Convert daily plan statement",
+      "lengthType": "S",
+      "input": "mama udheeta bath kanna kaemathi.",
+      "expectedOutput": "මම උදේට බත් කන්න කැමති.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Future tense",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0002",
+      "name": "Convert polite request with thanks",
+      "lengthType": "M",
+      "input": "karuNaakaralaa poddak inna puluvandha? bohoma sthuthiyi.",
+      "expectedOutput": "කරුණාකරලා පොඩ්ඩක් ඉන්න පුලුවන්ද? බොහොම ස්තුතියි.",
+      "category": {
+        "inputType": "Greeting / request / response",
+        "sentenceFocus": "Interrogative (question)",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0003",
+      "name": "Convert short command to act now",
+      "lengthType": "S",
+      "input": "ikmanata mata call ekak ganna.",
+      "expectedOutput": "ඉක්මනට මට call එකක් ගන්න.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Imperative (command)",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0004",
+      "name": "Convert Future tense",
+      "lengthType": "S",
+      "input": "api iilaGA sathiyee gamee enavaa.",
+      "expectedOutput": "අපි ඊලඟ සතියේ ගමේ එනවා.",
+      "category": {
+        "inputType": "Future time reference (iiLaGa sathiyee) correctly converted.",
+        "sentenceFocus": "Plural subject (api) handled accurately.",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0005",
+      "name": "Convert past tense event",
+      "lengthType": "M",
+      "input": "api udhee library giyaa, passee coffee bonna giyaa.",
+      "expectedOutput": "අපි උදේ library ගියා, පස්සේ coffee බොන්න ගියා.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Past tense",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0006",
+      "name": "Convert negative preference",
+      "lengthType": "M",
+      "input": "mata ee sapaththuva hariyata set naehae.",
+      "expectedOutput": "මට ඒ සපත්තුව හරියට සෙට් නැහැ.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Negation (negative form)",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0007",
+      "name": "Convert pronoun variety (they)",
+      "lengthType": "M",
+      "input": "eyaalaa adha meeting ekata enavaa kiyalaa kivvaa.",
+      "expectedOutput": "එයාලා අද meeting එකට එනවා කියලා කිව්වා.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Pronoun variation (I/you/we/they)",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0008",
+      "name": "Convert descriptive paragraph",
+      "lengthType": "L",
+      "input": "raathri chandhraalookaya mRUdhu lesa ahasa puraa paethira yadhdhii, thaarakaa mRUdhu lesa dhilemin, sisil suLaGAk saamakaamii haa sundhara vaathaavaraNayak nirmaaNaya karayi.",
+      "expectedOutput": "රාත්‍රි චන්ද්‍රාලෝකය මෘදු ලෙස අහස පුරා පැතිර යද්දී, තාරකා මෘදු ලෙස දිලෙමින්, සිසිල් සුළඟක් සාමකාමී හා සුන්දර වාතාවරණයක් නිර්මාණය කරයි.",
+      "category": {
+        "inputType": "Complex descriptive sentence",
+        "sentenceFocus": "L (31–299 characters)",
+        "qualityFocus": ""
+      }
+    },
+    {
+      "id": "Pos_Fun_0009",
+      "name": "Convert question about location",
+      "lengthType": "M",
+      "input": "oyaa dhaen koheedha innee?",
+      "expectedOutput": "ඔයා දැන් කොහේද ඉන්නේ?",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Interrogative (question)",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0010",
+      "name": "Convert compound sentence (reason)",
+      "lengthType": "M",
+      "input": "mama yanna haedhuvath, vaessa nisaa yannee naehae.",
+      "expectedOutput": "මම යන්න හැදුවත්, වැස්ස නිසා යන්නේ නැහැ.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Compound sentence",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0011",
+      "name": "Convert complex condition",
+      "lengthType": "M",
+      "input": "oyaa free vunaama mama ehenam ennam.",
+      "expectedOutput": "ඔයා free වුනාම මම එහෙනම් එන්නම්.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Complex sentence",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0012",
+      "name": "Mixed English brand term inside",
+      "lengthType": "M",
+      "input": "mama WhatsApp eken details tika yavannam.",
+      "expectedOutput": "මම WhatsApp එකෙන් details ටික යවන්නම්.",
+      "category": {
+        "inputType": "Mixed Singlish + English",
+        "sentenceFocus": "Future tense",
+        "qualityFocus": "Robustness validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0013",
+      "name": "Mixed English tech word",
+      "lengthType": "M",
+      "input": "WiFi connect velaa naethnam router eka restart karanna.",
+      "expectedOutput": "WiFi connect වෙලා නැත්නම් router එක restart කරන්න.",
+      "category": {
+        "inputType": "Mixed Singlish + English",
+        "sentenceFocus": "Imperative (command)",
+        "qualityFocus": "Robustness validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0014",
+      "name": "Numbers + currency in sentence",
+      "lengthType": "M",
+      "input": "total eka USD 45 vitharayi, tax eka add venavaa.",
+      "expectedOutput": "total එක USD 45 විතරයි, tax එක add වෙනවා.",
+      "category": {
+        "inputType": "Punctuation / numbers",
+        "sentenceFocus": "Simple sentence",
+        "qualityFocus": "Formatting preservation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0015",
+      "name": "Date with dots",
+      "lengthType": "M",
+      "input": "01.02.2026 dhavasata ammata appointment ekak thiyenavaa.",
+      "expectedOutput": "01.02.2026 දවසට අම්මට appointment එකක් තියෙනවා.",
+      "category": {
+        "inputType": "Punctuation / numbers",
+        "sentenceFocus": "Present tense",
+        "qualityFocus": "Formatting preservation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0016",
+      "name": "Time + short command",
+      "lengthType": "S",
+      "input": "heta 6.15 PM passe enna.",
+      "expectedOutput": "හෙට 6.15 PM පස්සෙ එන්න.",
+      "category": {
+        "inputType": "Punctuation / numbers",
+        "sentenceFocus": "Imperative (command)",
+        "qualityFocus": "Formatting preservation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0017",
+      "name": "Unit measurement included",
+      "lengthType": "M",
+      "input": "rice kg 2k ganna, saha sugar kg 1k ganna.",
+      "expectedOutput": "rice kg 2ක් ගන්න, සහ sugar kg 1ක් ගන්න.",
+      "category": {
+        "inputType": "Punctuation / numbers",
+        "sentenceFocus": "Compound sentence",
+        "qualityFocus": "Robustness validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0018",
+      "name": "Multiple spaces robustness",
+      "lengthType": "S",
+      "input": "ohu dhaen gamana yanna ready.",
+      "expectedOutput": "ඔහු දැන් ගමන යන්න ready.",
+      "category": {
+        "inputType": "Formatting (spaces / line breaks / paragraph)",
+        "sentenceFocus": "Present tense",
+        "qualityFocus": "Formatting preservation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0019",
+      "name": "Line breaks conversion",
+      "lengthType": "M",
+      "input": "mama anidhdhaa gedhara yanavaa.\r\noyath enna.",
+      "expectedOutput": "මම අනිද්දා ගෙදර යනවා.\r\nඔයත් එන්න.",
+      "category": {
+        "inputType": "Formatting (spaces / line breaks / paragraph)",
+        "sentenceFocus": "Interrogative (question)",
+        "qualityFocus": "Formatting preservation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0020",
+      "name": "Place name should remain readable",
+      "lengthType": "M",
+      "input": "api Galle yanna hithuvaa, namuth traffic ekak thibunaa.",
+      "expectedOutput": "අපි Galle යන්න හිතුවා, නමුත් traffic එකක් තිබුනා.",
+      "category": {
+        "inputType": "Names / places / common English words",
+        "sentenceFocus": "Compound sentence",
+        "qualityFocus": "Robustness validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0021",
+      "name": "Word pattern with ephasis",
+      "lengthType": "M",
+      "input": "ahanna ahanna, meeka aththatama hodhayi.",
+      "expectedOutput": "අහන්න අහන්න, මේක අත්තටම හොදයි.",
+      "category": {
+        "inputType": "Word combination / phrase pattern",
+        "sentenceFocus": "Simple sentence",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0022",
+      "name": "Joined vs spaced words (spaced)",
+      "lengthType": "M",
+      "input": "mama gedhara yanna kalin bag eka pack karanavaa.",
+      "expectedOutput": "මම ගෙදර යන්න කලින් bag එක pack කරනවා.",
+      "category": {
+        "inputType": "Daily language usage",
+        "sentenceFocus": "Present tense",
+        "qualityFocus": "Accuracy validation"
+      }
+    },
+    {
+      "id": "Pos_Fun_0023",
+      "name": "Convert future response sentence",
+      "lengthType": "M",
+      "input": "hari, mama eeka balalaa oyaata anivaarYenma kiyannam.",
+      "expectedOutput": "හරි, මම ඒක බලලා ඔයාට අනිවාර්යෙන්ම කියන්නම්.",
+      "category": {
+        "inputType": "Greeting / request / response",
+        "sentenceFocus": "Future tense",
+        "qualityFocus": "Accuracy validation"
+      }
+    }
+  ],
+  "negativeTests": [
+    {
+      "id": "Neg_Fun_0001",
+      "name": "Symbol-only string",
+      "lengthType": "S",
+      "input": "@#@#@#",
+      "expectedOutput": "System should recognize the input as invalid and avoid Sinhala conversion.",
+      "category": {
+        "inputType": "Invalid non-text input",
+        "sentenceFocus": "No sentence structure",
+        "qualityFocus": "Input validation robustness"
+      },
+      "expectedIssue": "System should recognize the input as invalid and avoid Sinhala conversion."
+    },
+    {
+      "id": "Neg_Fun_0002",
+      "name": "Numeric sequence as input",
+      "lengthType": "S",
+      "input": "1234567890",
+      "expectedOutput": "Numeric data should not be processed as translatable text.",
+      "category": {
+        "inputType": "Numeric-only input",
+        "sentenceFocus": "Invalid language content",
+        "qualityFocus": "Robustness validation"
+      },
+      "expectedIssue": "Numeric data should not be processed as translatable text."
+    },
+    {
+      "id": "Neg_Fun_0003",
+      "name": "Unstructured consonant string",
+      "lengthType": "S",
+      "input": "trndlk",
+      "expectedOutput": "System should not generate meaningful Sinhala text from invalid phonetic input.",
+      "category": {
+        "inputType": "Invalid phonetic structure",
+        "sentenceFocus": "No meaningful sentence",
+        "qualityFocus": "Conversion accuracy failure"
+      },
+      "expectedIssue": "System should not generate meaningful Sinhala text from invalid phonetic input."
+    },
+    {
+      "id": "Neg_Fun_0004",
+      "name": "Irregular internal spacing",
+      "lengthType": "S",
+      "input": "mama GitHub eken connect karaa",
+      "expectedOutput": "System should normalize spacing or fail gracefully without corrupting output.",
+      "category": {
+        "inputType": "Spacing irregularities",
+        "sentenceFocus": "Simple sentence structure",
+        "qualityFocus": "Input normalization issue"
+      },
+      "expectedIssue": "System should normalize spacing or fail gracefully without corrupting output."
+    },
+    {
+      "id": "Neg_Fun_0005",
+      "name": "Special characters inside words",
+      "lengthType": "S",
+      "input": "ma@ma ged#hara",
+      "expectedOutput": "System should ignore special characters or reject the input cleanly.",
+      "category": {
+        "inputType": "Mixed valid and invalid characters",
+        "sentenceFocus": "Word boundary errors",
+        "qualityFocus": "Robustness validation"
+      },
+      "expectedIssue": "System should ignore special characters or reject the input cleanly."
+    },
+    {
+      "id": "Neg_Fun_0006",
+      "name": "Empty input with whitespace",
+      "lengthType": "S",
+      "input": "",
+      "expectedOutput": "Output should remain empty and no conversion should be attempted.",
+      "category": {
+        "inputType": "Empty input handling",
+        "sentenceFocus": "No sentence content",
+        "qualityFocus": "UI and validation robustness"
+      },
+      "expectedIssue": "Output should remain empty and no conversion should be attempted."
+    },
+    {
+      "id": "Neg_Fun_0007",
+      "name": "Punctuation-heavy input",
+      "lengthType": "S",
+      "input": "!!!...???",
+      "expectedOutput": "Punctuation should not be interpreted as translatable language.",
+      "category": {
+        "inputType": "Punctuation-only input",
+        "sentenceFocus": "Invalid sentence form",
+        "qualityFocus": "Error handling weakness"
+      },
+      "expectedIssue": "Punctuation should not be interpreted as translatable language."
+    },
+    {
+      "id": "Neg_Fun_0008",
+      "name": "Emojis within sentence",
+      "lengthType": "M",
+      "input": "mama gedhara 😊 inne",
+      "expectedOutput": "Emojis should not interfere with correct text conversion.",
+      "category": {
+        "inputType": "Unicode symbol handling",
+        "sentenceFocus": "Simple sentence",
+        "qualityFocus": "Robustness validation"
+      },
+      "expectedIssue": "Emojis should not interfere with correct text conversion."
+    },
+    {
+      "id": "Neg_Fun_0009",
+      "name": "Mixed casing weirdly",
+      "lengthType": "M",
+      "input": "MaMa DaN GeDhArA InNe",
+      "expectedOutput": "System should normalize casing before conversion.",
+      "category": {
+        "inputType": "Case normalization issue",
+        "sentenceFocus": "Simple sentence",
+        "qualityFocus": "Robustness validation"
+      },
+      "expectedIssue": "System should normalize casing before conversion."
+    },
+    {
+      "id": "Neg_Fun_0010",
+      "name": "Repetitive meaningless pattern",
+      "lengthType": "M",
+      "input": "la la la la la la la la",
+      "expectedOutput": "System should not generate misleading or unstable output for meaningless repetition.",
+      "category": {
+        "inputType": "Repetitive pattern stress",
+        "sentenceFocus": "Invalid semantic content",
+        "qualityFocus": "Robustness validation"
+      },
+      "expectedIssue": "System should not generate misleading or unstable output for meaningless repetition."
+    }
+  ]
+  
+}
